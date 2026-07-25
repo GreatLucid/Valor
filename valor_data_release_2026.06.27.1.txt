@@ -1,0 +1,31 @@
+﻿Valor Data Pack Release
+
+dataVersion:
+2026.06.27.1
+
+file:
+valor_data_2026.06.27.1.zip
+
+localPath:
+C:\Valor_V2 - Copy\valor_data_2026.06.27.1.zip
+
+downloadUrl:
+PASTE_WIX_FILE_URL_HERE_AFTER_UPLOAD
+
+sha256:
+ab0805d5744af25955a2fc09c30811d069a3410f458879380bed54f793877a85
+
+sizeBytes:
+15565142
+
+channel:
+alpha
+
+active:
+true
+
+required:
+false
+
+notes:
+Updated baseline, corner map, turn profile, combo meta, track geometry, and baseline CSV data.

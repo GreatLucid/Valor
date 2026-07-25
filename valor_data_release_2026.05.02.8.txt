@@ -1,0 +1,16 @@
+﻿Data Pack Release
+
+dataVersion:
+2026.05.02.8
+
+file:
+valor_data_2026.05.02.8.zip
+
+downloadUrl:
+https://cd5a79a5-76ce-4be1-ac11-4383dd4795be.usrfiles.com/archives/cd5a79_1ec92c1ef360414bab130221ed448974.zip
+
+sha256:
+2E48FFCE0CC151FF73FADDE1FC301FBFBB894A3451E887B76EAE9C12EC398CEE
+
+notes:
+Updated baseline and track data.

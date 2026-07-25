@@ -1,0 +1,49 @@
+{
+  "version": 22,
+  "delta_target_mode": "valor_baseline",
+  "assets": {
+    "delta": {
+      "x": 1406,
+      "y": 1325,
+      "w": 531,
+      "h": 112,
+      "closed": false
+    },
+    "radio": {
+      "x": 1945,
+      "y": 1334,
+      "w": 561,
+      "h": 96,
+      "closed": false
+    },
+    "map": {
+      "x": 1986,
+      "y": 121,
+      "w": 521,
+      "h": 260,
+      "closed": false
+    },
+    "coach": {
+      "x": 1585,
+      "y": 1108,
+      "w": 398,
+      "h": 206,
+      "closed": false
+    },
+    "radar": {
+      "x": 788,
+      "y": 1004,
+      "w": 312,
+      "h": 279,
+      "closed": false
+    },
+    "battle": {
+      "x": 981,
+      "y": 1284,
+      "w": 420,
+      "h": 181,
+      "closed": false
+    }
+  },
+  "updated_at": 1777604303.756729
+}

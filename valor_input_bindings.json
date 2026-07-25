@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "updated_at": 1777610460.8752892,
+  "ptt": {
+    "mode": "joystick",
+    "joystick": {
+      "backend": "winmm",
+      "device_index": 0,
+      "device_name": "Microsoft PC-joystick driver",
+      "device_guid": "winmm:046d:c276:0",
+      "button": 1,
+      "control_type": "button",
+      "control_index": 1,
+      "control_value": null
+    }
+  }
+}
